@@ -58,6 +58,7 @@ Reboot, then log in on tty1. dwm starts automatically from `.bashrc`.
 - **Wi-Fi:** the nm-applet icon appears in the tray; connect from it.
 - **GitHub Desktop:** the first launch asks you to set up a keyring password.
 - **Low battery:** warnings come from batsignal and the shutdown from `scripts/battery-shutdown`.
+- **Neovim:** the first `nvim` launch downloads the plugins and needs internet. `:Lazy restore` installs the versions pinned in `lazy-lock.json`.
 
 ## After editing
 
@@ -66,6 +67,7 @@ Reboot, then log in on tty1. dwm starts automatically from `.bashrc`.
 | `dwm/` (including `config.h`) | `cd ~/dotfiles/dwm && sudo make clean install`, then restart dwm (`Super+Shift+Q`, log in again) |
 | `slstatus/` | `cd ~/dotfiles/slstatus && sudo make clean install`, then restart dwm |
 | `config/<folder>` or `config/starship.toml` | Copy it to `~/.config/`, then reopen the app |
+| Neovim plugins (`:Lazy update`, or extras toggled in `:LazyExtras`) | Copy `~/.config/nvim/lazy-lock.json` and `lazyvim.json` back into `config/nvim/`. Re-running `install.sh` overwrites the live `lazy-lock.json` with the repo's |
 | `home/` dotfiles | Copy to `~/`, then open a new shell (or log in again for `.xinitrc`) |
 | `xorg/30-touchpad.conf` | `sudo cp` it to `/etc/X11/xorg.conf.d/`, then log in again |
 | `scripts/lock`, `scripts/battery` | Nothing; they are used in place |
@@ -133,6 +135,7 @@ that no longer exists. From the live ISO:
 - `home/.bashrc`, the starship configs and the fastfetch config: adapted from [ChrisTitusTech/mybash](https://github.com/ChrisTitusTech/mybash) (MIT).
 - `config/rofi/powermenu.sh` and `config/rofi/themes/powermenu.rasi`: from [adi1090x/rofi](https://github.com/adi1090x/rofi) (GPL-3.0), modified.
 - Catppuccin Macchiato palettes for rofi, dunst and alacritty: [catppuccin](https://github.com/catppuccin) (MIT).
+- `config/nvim/`: based on the [LazyVim starter](https://github.com/LazyVim/starter) (Apache-2.0), with Catppuccin Macchiato colors.
 - [ChrisTitusTech/linutil](https://github.com/ChrisTitusTech/linutil): used for the base install, not included.
 
 License texts: THIRD-PARTY-NOTICES.md and licenses/.

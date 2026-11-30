@@ -77,6 +77,7 @@ PACMAN_PACKAGES=(
     xdg-desktop-portal-gtk dex xss-lock mate-polkit
     trash-cli bat tree batsignal
     bash-completion fzf
+    ripgrep fd tree-sitter-cli
 
     # Fonts
     noto-fonts-emoji
@@ -99,7 +100,7 @@ success "AUR packages installed"
 # ─────────────────────────────────────────────
 info "Copying config files..."
 
-CONFIG_DIRS=(alacritty rofi flameshot fastfetch dunst)
+CONFIG_DIRS=(alacritty rofi flameshot fastfetch dunst nvim)
 for dir in "${CONFIG_DIRS[@]}"; do
     if [[ -d "$DOTFILES_DIR/config/$dir" ]]; then
         mkdir -p "$HOME/.config/$dir"
