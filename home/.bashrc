@@ -196,6 +196,13 @@ alias logs="sudo find /var/log -type f -exec file {} \; | grep 'text' | cut -d' 
 # SHA1
 alias sha1='openssl sha1'
 
+# Tailscale
+alias tsup='sudo tailscale up'                    # connect
+alias tsdown='sudo tailscale down'                # disconnect
+alias tsst='tailscale status'                     # show devices
+alias tson='sudo tailscale set --exit-node=miami' # exit node on
+alias tsoff='sudo tailscale set --exit-node='     # exit node off
+
 #######################################################
 # SPECIAL FUNCTIONS
 #######################################################
