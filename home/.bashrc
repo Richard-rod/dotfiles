@@ -203,6 +203,9 @@ alias tsst='tailscale status'                     # show devices
 alias tson='sudo tailscale set --exit-node=miami' # exit node on
 alias tsoff='sudo tailscale set --exit-node='     # exit node off
 
+#LAN
+alias wake-desktop='ssh miami /mnt/HDDs/scripts/wake-desktop.sh'
+
 #######################################################
 # SPECIAL FUNCTIONS
 #######################################################
